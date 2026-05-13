@@ -1,0 +1,6 @@
+Model,Accuracy,ROC-AUC
+Logistic,0.9633,0.9637
+Decision Tree,0.9633,0.9569
+Random Forest,0.9633,0.9692
+Gradient Boosting,0.9533,0.9641
+XGBoost,0.9633,0.9656
